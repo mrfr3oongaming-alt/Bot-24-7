@@ -1,0 +1,12 @@
+{
+  "name": "lemoncraft-bot-24h",
+  "version": "1.0.0",
+  "description": "Minecraft Bedrock Bot 24/7",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.28.2"
+  }
+}
